@@ -1,17 +1,35 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Salon-themed color palette
+export const SalonColors = {
+  roseGold: '#C9A87C',
+  roseGoldLight: '#E8D5B7',
+  roseGoldDark: '#A07850',
+  plum: '#4A1942',
+  plumLight: '#7B3F7A',
+  plumDark: '#2D0F2C',
+  cream: '#FDF6EE',
+  creamDark: '#F5EAD8',
+  charcoal: '#1C1C1E',
+  charcoalLight: '#2C2C2E',
+  white: '#FFFFFF',
+  softGray: '#8E8E93',
+  lightGray: '#D1D1D6',
+  errorRed: '#FF453A',
+  successGreen: '#30D158',
+  userBubble: '#4A1942',
+  assistantBubble: '#F2E9F7',
+  userBubbleText: '#FFFFFF',
+  assistantBubbleText: '#1C1C1E',
+};
+
+const tintColorLight = SalonColors.plum;
+const tintColorDark = SalonColors.roseGold;
 
 export const Colors = {
   light: {
     text: '#11181C',
-    background: '#fff',
+    background: SalonColors.cream,
     tint: tintColorLight,
     icon: '#687076',
     tabIconDefault: '#687076',
@@ -19,7 +37,7 @@ export const Colors = {
   },
   dark: {
     text: '#ECEDEE',
-    background: '#151718',
+    background: SalonColors.charcoal,
     tint: tintColorDark,
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
@@ -29,13 +47,9 @@ export const Colors = {
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: 'ui-monospace',
   },
   default: {
